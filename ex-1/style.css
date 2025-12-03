@@ -167,4 +167,64 @@ h3 {
   left: 0px;
 }
 
-/* Start coding here */
+@media only screen and (max-width: 430px) {
+  body {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .topic {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    height: 10vh;
+    margin-top: 4vh;
+  }
+
+  h1 {
+    font-size: 2rem;
+    font-weight: 700px;
+    color: #183b56;
+  }
+
+  .line {
+    background: linear-gradient(
+      to bottom,
+      transparent 50%,
+      #ff8345,
+      hsla(20, 100%, 64%, 1)
+    );
+  }
+
+  .categories {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    min-width: 375px;
+    width: 100vw;
+    height: 50vh;
+  }
+
+  .row-1,
+  .row-2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .job-item,
+  .job-more {
+    position: relative;
+    width: 280px;
+    height: 268px;
+    padding: 30px;
+    margin: 10px 10px;
+    border: 1px solid #ededed;
+    border-radius: 8px;
+  }
+}
