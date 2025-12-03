@@ -167,4 +167,43 @@ h3 {
   left: 0px;
 }
 
-/* Start coding here */
+@media only screen and (max-width: 600px) {
+
+  /* แถวเปลี่ยนเป็นคอลัมน์ */
+  .row-1,
+  .row-2 {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* กล่องกว้างเต็มและสูงอัตโนมัติ */
+  .job-item,
+  .job-more {
+    width: 90%;
+    height: auto;
+    margin: 10px 0;
+  }
+
+  /* เอา absolute ออก ไม่งั้นฟอนต์จะทับ */
+  .job-item h2,
+  .job-item h4,
+  .job-more h3 {
+    position: static; 
+    margin-top: 10px;
+  }
+
+  /* ย้าย icon ให้อยู่ด้านบนฟอนต์ แสดงได้ถูกต้อง */
+  .icon {
+    margin-bottom: 10px;
+  }
+
+  /* ลูกศรไม่ลอยไปทับ */
+  .arrow,
+  .explore-more-arrow {
+    position: static;
+    margin-left: auto;
+    margin-top: 10px;
+  }
+
+}
+
